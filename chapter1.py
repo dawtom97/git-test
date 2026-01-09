@@ -20,3 +20,6 @@ x = 10
 # git checkout - powrót do najnowszego commita / brancha
 
 print(123)
+
+# git switch -c nazwa - nowa gałąż
+# git switch nazwa - przełączenie na gałąź
