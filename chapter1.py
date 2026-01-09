@@ -18,3 +18,5 @@ x = 10
 
 # git checkout id_commita - podróż do określonego commita
 # git checkout - powrót do najnowszego commita / brancha
+
+print(123)
