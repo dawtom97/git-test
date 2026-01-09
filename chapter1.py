@@ -10,3 +10,8 @@ x = 10
 # .gitignore - plik do ingorowania plików i sciezek
 
 # git add . - dodaj wszystko na raz
+
+# git commit -m "wiadomosc" - utworzenie commita / punktu w czasie / snapshota
+
+# git log - sprawdzenie commitów
+# git log --online - skrótowe sprawdzenie commitów
