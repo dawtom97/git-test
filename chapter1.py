@@ -15,3 +15,6 @@ x = 10
 
 # git log - sprawdzenie commitów
 # git log --online - skrótowe sprawdzenie commitów
+
+# git checkout id_commita - podróż do określonego commita
+# git checkout - powrót do najnowszego commita / brancha
